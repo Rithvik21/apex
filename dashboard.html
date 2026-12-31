@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APEX · Autonomous RC simulator</title>
+<style>
+:root{color-scheme:dark;--bg:#080e14;--surface:#101923;--line:#273644;--text:#edf5fb;--muted:#93a9bb;--a:#69f3c5;--b:#80adff;--o:#ffa269;font:14px system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg)}
+main{width:min(1370px,95%);margin:auto;padding:24px 0}
+header,.row,.controls,.modes,.brand,.key,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,footer{justify-content:space-between}
+header{margin-bottom:21px}
+.brand b{font:bold italic 29px Arial;letter-spacing:2px}
+.brand svg{width:43px}
+.brand span{color:#bad0de;border-left:1px solid #304253;padding-left:16px}
+button,select{color:var(--text);background:var(--surface);border:1px solid #344554;border-radius:7px;padding:9px 14px;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:var(--a)}
+.modes{gap:0;border:1px solid #344554;border-radius:8px;padding:3px;background:#0a111a}
+.modes button{padding:6px 14px;color:var(--muted);background:transparent;border:0;border-radius:5px}
+.modes [aria-pressed=true]{background:#1a3938;color:var(--a)}
+main>section,article{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.row{padding:13px 18px}
+h2,.tag{font:600 11px ui-monospace,monospace;letter-spacing:1.4px;text-transform:uppercase;color:#c6d6df;margin:0}
+.tag{color:var(--a);letter-spacing:1px}
+.key{color:#a8bac9;font-size:12px;gap:17px}
+i{display:inline-block;background:var(--c);height:3px;width:12px;margin:0 6px 3px 0;border-radius:2px}
+canvas{display:block;width:100%;touch-action:pan-y}
+#scene{background:#0a131d;height:clamp(260px,26vw,374px);border-block:1px solid var(--line)}
+#map{height:58px;cursor:crosshair;background:#0a131d}
+#cost{height:85px;cursor:crosshair}
+#plot{height:93px;cursor:crosshair}
+.controls{padding:13px 18px;border-top:1px solid var(--line);gap:10px}
+.controls button{padding:7px 11px;font:600 14px system-ui}
+#play{background:var(--a);color:#07271f;border-color:var(--a);min-width:86px}
+.controls select{padding:7px 8px}
+input{flex:1;min-width:60px;accent-color:var(--a);cursor:pointer}
+output,small,.mono,td{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;font-variant-numeric:tabular-nums}
+small,footer,th,.caption{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);margin:14px 0}
+.stats div{padding:14px 19px;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font:500 25px ui-monospace,monospace;margin-top:4px;letter-spacing:-1px}
+.stats small{font-size:13px;letter-spacing:0}
+.grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:14px}
+article{padding:16px 18px;min-width:0}
+article .row{padding:0 0 12px}
+.caption{font-size:12px;line-height:1.5;margin:5px 0 0}
+table{width:100%;border-collapse:collapse;text-align:right}
+td,th{padding:7px 0;border-bottom:1px solid var(--line);font-size:12px;font-weight:400}
+th:first-child,td:first-child{text-align:left}
+tr.active{color:var(--a)}
+footer{padding:15px 1px;font-size:12px}
+a{color:var(--a);text-decoration:none}
+label{font-size:12px;color:#b6c6d4;cursor:pointer}
+label input{min-width:0;vertical-align:middle}
+#hint{color:var(--a)}
+@media(max-width:940px){.grid{grid-template-columns:1fr 1fr}.grid article:last-child{grid-column:span 2}.stats div{padding:12px}.stats b{font-size:19px}.brand span{font-size:12px}header{gap:16px}.stats small{font-size:11px}}
+@media(max-width:640px){main{padding:15px 0}.brand span{padding-left:9px}.brand b{font-size:23px}.brand svg{width:32px}.brand{gap:7px}.grid{display:block}article{margin-bottom:10px}.stats{grid-template-columns:repeat(3,1fr)}.stats div{padding:10px 8px;border:0}.stats b{font-size:18px}.row,.controls{padding:10px}.key{gap:8px;font-size:11px}.controls{gap:7px}#seek{flex-basis:100%;order:-1}.controls button{padding:6px 8px}#play{min-width:74px}.controls output{font-size:10px}.modes button,select{padding:7px 9px;font-size:13px}#scene{height:248px}.controls select{margin-left:auto}.stats .tag{font-size:9px}}
+</style>
+<main>
+<header>
+<div class="brand"><svg viewBox="0 0 48 32" aria-hidden="true"><path fill="#69f3c5" d="M0 30 21 2h9L9 30zm15 0L32 7l15 23H36l-5-9-7 9z"/></svg><b>APEX</b><span>Autonomous RC simulator</span></div>
+<div class="controlsTop row" style="padding:0"><select id="course" aria-label="Course"></select><div class="modes"><button id="fixed">Fixed speed</button><button id="adaptive">Adaptive</button></div></div>
+</header>
+<section>
+<div class="row"><h2 id="state">Decision replay</h2>
+<div class="key"><label><input type="checkbox" id="scan" checked> LiDAR</label><label><input type="checkbox" id="fan" checked> 63 paths</label><span><i style="--c:var(--a)"></i>Selected</span><span><i style="--c:var(--o)"></i>Obstacle</span></div></div>
+<canvas id="scene" aria-label="Vehicle, obstacles, laser scans and predicted paths"></canvas>
+<canvas id="map" aria-label="Course overview. Click to seek along the route"></canvas>
+<div class="controls">
+<button id="play">▶ Play</button><button id="prev" aria-label="Previous step" title="Previous step (left arrow)">❮</button><button id="next" aria-label="Next step" title="Next step (right arrow)">❯</button>
+<input id="seek" type="range" min="0" value="0" aria-label="Simulation step"><output id="time"></output>
+<select id="rate" aria-label="Playback rate"><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option><option value="2">2×</option></select>
+</div>
+</section>
+<section class="stats" id="stats"></section>
+<div class="grid">
+<article><div class="row"><h2>Control cost</h2><small id="shape"></small></div><canvas id="cost" aria-label="Candidate cost matrix, brighter cells have lower cost"></canvas><div class="caption" id="hint"></div><p class="caption">Hover or tap a cell to inspect its path. Brighter is better.</p></article>
+<article><div class="row"><h2>Speed by distance</h2><small>m/s</small></div><canvas id="plot" aria-label="Speed traces of fixed and adaptive runs"></canvas><div class="key"><span><i style="--c:var(--a)"></i>Adaptive</span><span><i style="--c:var(--b)"></i>Fixed</span></div></article>
+<article><div class="row"><h2>Course results</h2><small id="noise"></small></div><table><thead><tr><th>Mode</th><th>Time</th><th>Min gap</th><th>Outcome</th></tr></thead><tbody id="results"></tbody></table><p id="compare" class="caption"></p></article>
+</div>
+<footer><span>Python replay · 31 beams · 80 ms steps · 0.96 s horizon</span><span>Space to play · ← → to step &nbsp; <a href="https://github.com/Rithvik21/apex">Source ↗</a></span></footer>
+</main>
+<script>
+'use strict';
+(async function(){
+const packed=/*REPLAY_DATA*/null;
+if(!packed) return document.querySelector('main').textContent='Run python replay.py first, then open index.html.';
+const bytes=Uint8Array.from(atob(packed),ch=>ch.charCodeAt(0));
+const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+const D=await new Response(stream).json();
+
+const $=id=>document.getElementById(id), mint='#69f3c5',blue='#80adff',orange='#ffa269',gray='#92aabd';
+let mode='adaptive',pair,run,k=0,playing=false,hover=-1,clock=0,last=0;
+const frame=()=>run.frames[Math.min(k,run.steps-1)], pose=()=>k===run.steps?run.end:frame().state;
+function surface(id){
+ const el=$(id),w=el.clientWidth,h=el.clientHeight,dpr=Math.min(devicePixelRatio,2);
+ if(el.width!==Math.round(w*dpr)||el.height!==Math.round(h*dpr)){el.width=Math.round(w*dpr);el.height=Math.round(h*dpr)}
+ const c=el.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);
+ c.font='11px ui-monospace, monospace';c.lineJoin='round';c.lineCap='round';return [c,w,h]
+}
+function line(c,pts,color,l=1){c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=color;c.lineWidth=l;c.stroke()}
+function dot(c,x,y,r,color){c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=color;c.fill()}
+function text(c,str,x,y,color=gray,align='left'){c.fillStyle=color;c.textAlign=align;c.fillText(str,x,y)}
+function scene(){
+ const [c,w,h]=surface('scene'), f=frame(), [x,y,a]=pose(), scale=Math.min((h-43)/D.width,w/7.6);
+ const origin=x-w*.285/scale, X=t=>(t-origin)*scale,Y=t=>h/2-t*scale,half=D.width/2;
+ const north=Y(half),south=Y(-half);
+ c.fillStyle='#0e1a25';c.fillRect(0,north,w,south-north);
+ for(let i=Math.floor(origin*2);i<=(origin+w/scale)*2;i++){
+  const u=X(i/2);line(c,[[u,north],[u,south]],i%2?'#13212e':'#1a2c3a');
+  if(i%4===0&&i>=0&&i<=80)text(c,i/2+' m',u,south+16,gray,'center')
+ }
+ for(let i=-4;i<=4;i++)line(c,[[0,Y(i/2)],[w,Y(i/2)]],i%2?'#13212e':'#1a2c3a');
+ for(let v of [north,south]){
+  line(c,[[0,v],[w,v]],'#41576a',2);
+  c.setLineDash([13,12]);line(c,[[0,v],[w,v]],'#7895a8',2);c.setLineDash([])
+ }
+ c.save();c.beginPath();c.rect(0,north,w,south-north);c.clip();
+ c.setLineDash([8,10]);line(c,[[0,Y(0)],[w,Y(0)]],'#385065');c.setLineDash([]);
+ for(const at of [0,D.length]){
+  let span=(south-north)/28;
+  for(let i=0;i<28;i++){c.fillStyle='#7895a8';c.fillRect(X(at)+span*(i%2),north+i*span,span,span)}
+ }
+ for(const [u,v,r] of run.drums){
+  const px=X(u),py=Y(v),rr=r*scale;
+  dot(c,px,py,rr+D.radius*scale,'#ff955910');
+  c.setLineDash([3,4]);c.strokeStyle='#f498623f';c.stroke();c.setLineDash([]);
+  dot(c,px,py,rr,'#452a25');c.strokeStyle=orange;c.lineWidth=1.5;c.stroke();
+  c.save();c.clip();for(let j=-2*rr;j<2*rr;j+=7)line(c,[[px+j,py-rr],[px+j+2*rr,py+rr]],'#ff93503a');c.restore();
+  dot(c,px,py,rr*.55,'#302321');c.strokeStyle='#ee8e57';c.lineWidth=1;c.stroke();
+  dot(c,px,py,rr*.17,orange)
+ }
+ const past=run.frames.slice(0,k+1).map(t=>[X(t.state[0]),Y(t.state[1])]);past.push([X(x),Y(y)]);
+ line(c,past,'#69f3c518',9);line(c,past,mint,2);
+ if(k<run.steps){
+  if($('scan').checked)f.ranges.forEach((r,i)=>{
+   let t=D.beams[i]+a,u=X(x+r*Math.cos(t)),v=Y(y+r*Math.sin(t));
+   line(c,[[X(x),Y(y)],[u,v]],'#63c9fa55',1);
+   if(f.hit.includes(i))dot(c,u,v,2.1,'#96dfff')
+  });
+  function trace(j,color,l){
+   const path=f.paths[j],p=[[X(x),Y(y)]];
+   for(let i=0;i<path.length;i+=2)p.push([X(x+path[i]/100),Y(y+path[i+1]/100)]);
+   line(c,p,color,l);if(l>=2)dot(c,...p.at(-1),3,color)
+  }
+  if($('fan').checked)f.paths.forEach((_,j)=>trace(j,'#839dff30',.95));
+  trace(f.best,'#69f3c525',9);trace(f.best,mint,2.5);
+  if(hover>=0&&hover!==f.best)trace(hover,'#ffdd83',2);
+ }
+ c.restore();
+ c.save();c.translate(X(x),Y(y));c.rotate(-a);c.scale(scale,scale);
+ c.beginPath();c.arc(0,0,D.radius,0,Math.PI*2);c.strokeStyle='#bcfff583';c.lineWidth=.015;c.stroke();
+ for(let j of [-1,1])for(let side of [-1,1]){
+  c.save();c.translate(.14*j,.14*side);if(j===1)c.rotate(-f.steer);c.fillStyle='#05090e';c.fillRect(-.068,-.04,.136,.08);c.restore()
+ }
+ c.fillStyle=mint;c.fillRect(-.20,-.107,.40,.214);c.fillStyle='#0d3442';c.fillRect(-.09,-.085,.18,.17);
+ c.fillStyle='#c8fff1';c.fillRect(.14,-.09,.038,.18);c.fillStyle=orange;c.fillRect(-.2,-.083,.022,.166);
+ dot(c,0,0,.046,'#e7fffc');c.restore();
+ text(c,'X  '+x.toFixed(2)+' m     Y  '+y.toFixed(2)+' m',13,15);
+ text(c,'STEP '+String(k).padStart(3,'0')+' / '+run.steps,w-13,15,mint,'right')
+}
+function map(){
+ const [c,w,h]=surface('map'),X=x=>15+x*(w-30)/D.length,Y=y=>h/2-y*8;
+ c.fillStyle='#142330';c.fillRect(15,8,w-30,h-16);
+ for(const [x,y,r] of run.drums)dot(c,X(x),Y(y),r*8,orange);
+ const path=run.frames.map(f=>[X(f.state[0]),Y(f.state[1])]);path.push([X(run.end[0]),Y(run.end[1])]);
+ line(c,path,'#506478',1.6);line(c,path.slice(0,k+1),mint,2);const [u,v]=path[k];
+ line(c,[[u,4],[u,h-4]],mint);dot(c,u,v,5,'#0e1b25');dot(c,u,v,3.5,mint)
+}
+function cost(){
+ const [c,w,h]=surface('cost'),f=frame(),rows=f.choices.length,cols=63/rows;
+ const low=Math.min(...f.costs),high=Math.max(...f.costs),cw=(w-39)/cols,ch=(h-21)/rows;
+ $('shape').textContent=rows+' × '+cols;
+ f.costs.forEach((z,i)=>{
+  const v=1-Math.log1p((z-low)*10)/Math.log1p((high-low)*10||1);
+  const x=38+(i%cols)*cw,y=Math.floor(i/cols)*ch;
+  c.fillStyle='hsl('+(222-53*v)+' 56% '+(17+39*v**3)+'%)';c.fillRect(x,y,cw-1,ch-2);
+  if(i===f.best||i===hover){c.strokeStyle=i===hover?'#ffdd83':'white';c.lineWidth=2;c.strokeRect(x+1,y+1,cw-2,ch-4)}
+ });
+ f.choices.forEach((v,i)=>text(c,v.toFixed(2),0,ch*(i+.5)+3));
+ text(c,'−18°',38,h-4);text(c,'0°',(w+38)/2,h-4,gray,'center');text(c,'+18°',w,h-4,gray,'right');
+ const idx=hover>=0?hover:f.best, deg=(idx%cols/(cols-1)*2-1)*.31*180/Math.PI;
+ $('hint').textContent=(idx===f.best?'Selected':'Candidate')+' · '+f.choices[Math.floor(idx/cols)].toFixed(2)+' m/s · '+deg.toFixed(1)+'° · J '+f.costs[idx].toFixed(2)
+}
+function plot(){
+ const [c,w,h]=surface('plot'),X=x=>24+x*(w-41)/D.length,Y=y=>h-19-y*(h-25)/5;
+ for(let i of [0,3,5]){line(c,[[24,Y(i)],[w-16,Y(i)]],'#304151');text(c,i,3,Y(i)+3)}
+ for(let i of [0,10,20,30,40])text(c,i+'m',X(i),h-3,gray,'center');
+ for(let m of ['fixed','adaptive'])line(c,pair[m].frames.map(f=>[X(f.state[0]),Y(f.speed)]),m==='fixed'?blue:mint,2);
+ const u=X(pose()[0]);line(c,[[u,2],[u,h-19]],'#eef6ff');dot(c,u,Y(frame().speed),3.5,'#fff')
+}
+function draw(){
+ const f=frame(),end=k===run.steps;
+ $('state').textContent=end?run.status:playing?'Replaying':'Decision replay';
+ $('play').textContent=end?'↺ Replay':playing?'Ⅱ Pause':'▶ Play';
+ $('seek').value=k;$('time').textContent=(k*D.dt).toFixed(2)+' / '+run.seconds.toFixed(2)+' s';
+ const metrics=[['Distance',pose()[0].toFixed(2),'m'],['Speed',f.speed.toFixed(2),'m/s'],['Steering',(f.steer*180/Math.PI).toFixed(1),'°'],['Step gap',(100*f.gap).toFixed(1),'cm'],['LiDAR hits',f.hit.length,'/ 31']];
+ $('stats').innerHTML=metrics.map(([title,v,u])=>'<div><span class="tag">'+title+'</span><b>'+v+' <small>'+u+'</small></b></div>').join('');
+ scene();map();cost();plot()
+}
+function pause(){playing=false;clock=0}
+function seek(n){pause();hover=-1;k=Math.max(0,Math.min(run.steps,Math.round(n)));draw()}
+function atDistance(x){let i=run.frames.findIndex(t=>t.state[0]>=x);seek(i<0?run.steps:i)}
+function load(m,position){
+ pause();mode=m;pair=D.runs[$('course').selectedIndex];run=pair[m];$('seek').max=run.steps;
+ $('results').innerHTML=['fixed','adaptive'].map(name=>{
+  $(name).setAttribute('aria-pressed',mode===name);
+  const r=pair[name];return '<tr class="'+(name===mode?'active':'')+'"><td>'+(name==='fixed'?'Fixed':'Adaptive')+'</td><td>'+r.seconds.toFixed(2)+' s</td><td>'+(100*r.min_gap).toFixed(1)+' cm</td><td>'+r.status+'</td></tr>'
+ }).join('');
+ $('noise').textContent='σ '+(run.noise*100).toFixed(1)+' cm';
+ const diff=pair.fixed.seconds-pair.adaptive.seconds;
+ $('compare').textContent=[pair.fixed,pair.adaptive].every(r=>r.status==='finished')?'Adaptive took '+Math.abs(diff).toFixed(2)+' s '+(diff>=0?'less':'more')+' on this course. Gaps include the car’s radius.':'Time comparison requires two finishes.';
+ atDistance(position)
+}
+function animate(now){
+ if(!playing)return;
+ clock+=(now-last)/1000*Number($('rate').value);last=now;
+ if(clock>=D.dt){k=Math.min(run.steps,k+Math.floor(clock/D.dt));clock%=D.dt;if(k===run.steps)pause();draw()}
+ if(playing)requestAnimationFrame(animate)
+}
+function toggle(){
+ if(playing){pause();draw();return}
+ if(k===run.steps)k=0;
+ playing=true;hover=-1;last=performance.now();draw();requestAnimationFrame(animate)
+}
+D.seeds.forEach(seed=>$('course').add(new Option('Course '+String(seed).padStart(3,'0'),seed)));
+$('course').onchange=()=>load(mode,0);
+for(let m of ['fixed','adaptive'])$(m).onclick=()=>load(m,pose()[0]-.00001);
+$('play').onclick=toggle;$('prev').onclick=()=>seek(k-1);$('next').onclick=()=>seek(k+1);
+$('seek').oninput=e=>seek(+e.target.value);
+for(let id of ['scan','fan'])$(id).onchange=scene;
+$('map').onclick=e=>atDistance(D.length*(e.offsetX-15)/($('map').clientWidth-30));
+$('plot').onclick=e=>atDistance(D.length*(e.offsetX-24)/($('plot').clientWidth-41));
+$('cost').onpointermove=$('cost').onclick=e=>{
+ const rows=frame().choices.length,cols=63/rows, i=Math.floor((e.offsetX-38)*cols/($('cost').clientWidth-39)),j=Math.floor(e.offsetY*rows/64);
+ hover=i>=0&&i<cols&&j>=0&&j<rows?i+j*cols:-1;
+ if(hover>=0)pause();draw()
+};
+$('cost').onpointerleave=()=>{hover=-1;cost();scene()};
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input,select,a')||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.target.matches('button')&&e.key===' ')return;
+ if(e.key===' '){e.preventDefault();toggle()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(k+(e.key==='ArrowRight'?1:-1))}
+});
+window.addEventListener('resize',draw);load('adaptive',0);seek(52);
+})().catch(error=>{document.querySelector('main').textContent='Unable to load replay. Use a current browser with gzip support. '+error.message});
+</script>
+</html>

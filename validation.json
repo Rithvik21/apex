@@ -1,0 +1,1802 @@
+[
+  {
+    "seed": 200,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35161,
+    "steps": 170,
+    "distance": 40.112
+  },
+  {
+    "seed": 201,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36824,
+    "steps": 170,
+    "distance": 40.147
+  },
+  {
+    "seed": 202,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.33635,
+    "steps": 170,
+    "distance": 40.036
+  },
+  {
+    "seed": 203,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37764,
+    "steps": 169,
+    "distance": 40.137
+  },
+  {
+    "seed": 204,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.35126,
+    "steps": 169,
+    "distance": 40.09
+  },
+  {
+    "seed": 205,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.35921,
+    "steps": 169,
+    "distance": 40.123
+  },
+  {
+    "seed": 206,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.3759,
+    "steps": 169,
+    "distance": 40.226
+  },
+  {
+    "seed": 207,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.3677,
+    "steps": 169,
+    "distance": 40.064
+  },
+  {
+    "seed": 208,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.3743,
+    "steps": 169,
+    "distance": 40.01
+  },
+  {
+    "seed": 209,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.36821,
+    "steps": 169,
+    "distance": 40.035
+  },
+  {
+    "seed": 210,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.37007,
+    "steps": 170,
+    "distance": 40.168
+  },
+  {
+    "seed": 211,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.84,
+    "min_gap": 0.3513,
+    "steps": 173,
+    "distance": 40.133
+  },
+  {
+    "seed": 212,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36768,
+    "steps": 170,
+    "distance": 40.155
+  },
+  {
+    "seed": 213,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37583,
+    "steps": 169,
+    "distance": 40.107
+  },
+  {
+    "seed": 214,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.36441,
+    "steps": 171,
+    "distance": 40.199
+  },
+  {
+    "seed": 215,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37568,
+    "steps": 169,
+    "distance": 40.053
+  },
+  {
+    "seed": 216,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.34348,
+    "steps": 170,
+    "distance": 40.056
+  },
+  {
+    "seed": 217,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.44,
+    "min_gap": 0.38233,
+    "steps": 168,
+    "distance": 40.204
+  },
+  {
+    "seed": 218,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.32205,
+    "steps": 171,
+    "distance": 40.039
+  },
+  {
+    "seed": 219,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35726,
+    "steps": 170,
+    "distance": 40.084
+  },
+  {
+    "seed": 220,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.38729,
+    "steps": 170,
+    "distance": 40.12
+  },
+  {
+    "seed": 221,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35089,
+    "steps": 170,
+    "distance": 40.139
+  },
+  {
+    "seed": 222,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.33558,
+    "steps": 171,
+    "distance": 40.026
+  },
+  {
+    "seed": 223,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35552,
+    "steps": 170,
+    "distance": 40.076
+  },
+  {
+    "seed": 224,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.36841,
+    "steps": 169,
+    "distance": 40.07
+  },
+  {
+    "seed": 225,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.31385,
+    "steps": 171,
+    "distance": 40.052
+  },
+  {
+    "seed": 226,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.3527,
+    "steps": 170,
+    "distance": 40.233
+  },
+  {
+    "seed": 227,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.32237,
+    "steps": 171,
+    "distance": 40.117
+  },
+  {
+    "seed": 228,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.35083,
+    "steps": 169,
+    "distance": 40.071
+  },
+  {
+    "seed": 229,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.35458,
+    "steps": 171,
+    "distance": 40.155
+  },
+  {
+    "seed": 230,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.76,
+    "min_gap": 0.38059,
+    "steps": 172,
+    "distance": 40.221
+  },
+  {
+    "seed": 231,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.37042,
+    "steps": 170,
+    "distance": 40.187
+  },
+  {
+    "seed": 232,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.92,
+    "min_gap": 0.35065,
+    "steps": 174,
+    "distance": 40.175
+  },
+  {
+    "seed": 233,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.34849,
+    "steps": 170,
+    "distance": 40.114
+  },
+  {
+    "seed": 234,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36402,
+    "steps": 170,
+    "distance": 40.001
+  },
+  {
+    "seed": 235,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.3687,
+    "steps": 169,
+    "distance": 40.145
+  },
+  {
+    "seed": 236,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37092,
+    "steps": 169,
+    "distance": 40.211
+  },
+  {
+    "seed": 237,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.35315,
+    "steps": 169,
+    "distance": 40.087
+  },
+  {
+    "seed": 238,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.33574,
+    "steps": 169,
+    "distance": 40.041
+  },
+  {
+    "seed": 239,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37421,
+    "steps": 169,
+    "distance": 40.135
+  },
+  {
+    "seed": 240,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.34582,
+    "steps": 170,
+    "distance": 40.017
+  },
+  {
+    "seed": 241,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36414,
+    "steps": 170,
+    "distance": 40.114
+  },
+  {
+    "seed": 242,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.37545,
+    "steps": 170,
+    "distance": 40.029
+  },
+  {
+    "seed": 243,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37516,
+    "steps": 169,
+    "distance": 40.099
+  },
+  {
+    "seed": 244,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.3369,
+    "steps": 171,
+    "distance": 40.05
+  },
+  {
+    "seed": 245,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36671,
+    "steps": 170,
+    "distance": 40.143
+  },
+  {
+    "seed": 246,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36157,
+    "steps": 170,
+    "distance": 40.013
+  },
+  {
+    "seed": 247,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.34724,
+    "steps": 170,
+    "distance": 40.149
+  },
+  {
+    "seed": 248,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36878,
+    "steps": 170,
+    "distance": 40.06
+  },
+  {
+    "seed": 249,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35271,
+    "steps": 170,
+    "distance": 40.14
+  },
+  {
+    "seed": 250,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37006,
+    "steps": 169,
+    "distance": 40.185
+  },
+  {
+    "seed": 251,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36863,
+    "steps": 170,
+    "distance": 40.029
+  },
+  {
+    "seed": 252,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37355,
+    "steps": 169,
+    "distance": 40.167
+  },
+  {
+    "seed": 253,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.38448,
+    "steps": 170,
+    "distance": 40.114
+  },
+  {
+    "seed": 254,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.3877,
+    "steps": 169,
+    "distance": 40.045
+  },
+  {
+    "seed": 255,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.34236,
+    "steps": 170,
+    "distance": 40.126
+  },
+  {
+    "seed": 256,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.3433,
+    "steps": 169,
+    "distance": 40.097
+  },
+  {
+    "seed": 257,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37108,
+    "steps": 169,
+    "distance": 40.015
+  },
+  {
+    "seed": 258,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36488,
+    "steps": 170,
+    "distance": 40.231
+  },
+  {
+    "seed": 259,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36817,
+    "steps": 170,
+    "distance": 40.17
+  },
+  {
+    "seed": 260,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.34047,
+    "steps": 169,
+    "distance": 40.112
+  },
+  {
+    "seed": 261,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36046,
+    "steps": 170,
+    "distance": 40.234
+  },
+  {
+    "seed": 262,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.76,
+    "min_gap": 0.35891,
+    "steps": 172,
+    "distance": 40.203
+  },
+  {
+    "seed": 263,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.37268,
+    "steps": 170,
+    "distance": 40.108
+  },
+  {
+    "seed": 264,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.35871,
+    "steps": 169,
+    "distance": 40.006
+  },
+  {
+    "seed": 265,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.37224,
+    "steps": 170,
+    "distance": 40.098
+  },
+  {
+    "seed": 266,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.76,
+    "min_gap": 0.35007,
+    "steps": 172,
+    "distance": 40.222
+  },
+  {
+    "seed": 267,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.35471,
+    "steps": 169,
+    "distance": 40.046
+  },
+  {
+    "seed": 268,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.338,
+    "steps": 170,
+    "distance": 40.14
+  },
+  {
+    "seed": 269,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35036,
+    "steps": 170,
+    "distance": 40.158
+  },
+  {
+    "seed": 270,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37158,
+    "steps": 169,
+    "distance": 40.108
+  },
+  {
+    "seed": 271,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.35448,
+    "steps": 171,
+    "distance": 40.21
+  },
+  {
+    "seed": 272,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.35681,
+    "steps": 169,
+    "distance": 40.178
+  },
+  {
+    "seed": 273,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.37363,
+    "steps": 170,
+    "distance": 40.022
+  },
+  {
+    "seed": 274,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.37685,
+    "steps": 170,
+    "distance": 40.108
+  },
+  {
+    "seed": 275,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35476,
+    "steps": 170,
+    "distance": 40.113
+  },
+  {
+    "seed": 276,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.92,
+    "min_gap": 0.36266,
+    "steps": 174,
+    "distance": 40.115
+  },
+  {
+    "seed": 277,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.3395,
+    "steps": 171,
+    "distance": 40.228
+  },
+  {
+    "seed": 278,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35893,
+    "steps": 170,
+    "distance": 40.143
+  },
+  {
+    "seed": 279,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35177,
+    "steps": 170,
+    "distance": 40.154
+  },
+  {
+    "seed": 280,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.37019,
+    "steps": 171,
+    "distance": 40.115
+  },
+  {
+    "seed": 281,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.44,
+    "min_gap": 0.36379,
+    "steps": 168,
+    "distance": 40.054
+  },
+  {
+    "seed": 282,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35929,
+    "steps": 170,
+    "distance": 40.167
+  },
+  {
+    "seed": 283,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35954,
+    "steps": 170,
+    "distance": 40.154
+  },
+  {
+    "seed": 284,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.36874,
+    "steps": 170,
+    "distance": 40.168
+  },
+  {
+    "seed": 285,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.3595,
+    "steps": 171,
+    "distance": 40.223
+  },
+  {
+    "seed": 286,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.36936,
+    "steps": 169,
+    "distance": 40.126
+  },
+  {
+    "seed": 287,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37677,
+    "steps": 169,
+    "distance": 40.167
+  },
+  {
+    "seed": 288,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.34512,
+    "steps": 171,
+    "distance": 40.005
+  },
+  {
+    "seed": 289,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37828,
+    "steps": 169,
+    "distance": 40.049
+  },
+  {
+    "seed": 290,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.36789,
+    "steps": 169,
+    "distance": 40.157
+  },
+  {
+    "seed": 291,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.36461,
+    "steps": 169,
+    "distance": 40.056
+  },
+  {
+    "seed": 292,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.92,
+    "min_gap": 0.35502,
+    "steps": 174,
+    "distance": 40.183
+  },
+  {
+    "seed": 293,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.31903,
+    "steps": 170,
+    "distance": 40.02
+  },
+  {
+    "seed": 294,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.52,
+    "min_gap": 0.37148,
+    "steps": 169,
+    "distance": 40.125
+  },
+  {
+    "seed": 295,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.36583,
+    "steps": 171,
+    "distance": 40.154
+  },
+  {
+    "seed": 296,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.92,
+    "min_gap": 0.3575,
+    "steps": 174,
+    "distance": 40.139
+  },
+  {
+    "seed": 297,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.44,
+    "min_gap": 0.38737,
+    "steps": 168,
+    "distance": 40.09
+  },
+  {
+    "seed": 298,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.68,
+    "min_gap": 0.33401,
+    "steps": 171,
+    "distance": 40.072
+  },
+  {
+    "seed": 299,
+    "mode": "fixed",
+    "status": "finished",
+    "seconds": 13.6,
+    "min_gap": 0.35284,
+    "steps": 170,
+    "distance": 40.081
+  },
+  {
+    "seed": 200,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.92,
+    "min_gap": 0.33627,
+    "steps": 149,
+    "distance": 40.279
+  },
+  {
+    "seed": 201,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.84,
+    "min_gap": 0.35598,
+    "steps": 148,
+    "distance": 40.26
+  },
+  {
+    "seed": 202,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.72,
+    "min_gap": 0.32468,
+    "steps": 159,
+    "distance": 40.242
+  },
+  {
+    "seed": 203,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.37683,
+    "steps": 155,
+    "distance": 40.365
+  },
+  {
+    "seed": 204,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.35794,
+    "steps": 157,
+    "distance": 40.256
+  },
+  {
+    "seed": 205,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.32,
+    "min_gap": 0.35432,
+    "steps": 154,
+    "distance": 40.205
+  },
+  {
+    "seed": 206,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.0,
+    "min_gap": 0.36017,
+    "steps": 150,
+    "distance": 40.307
+  },
+  {
+    "seed": 207,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.92,
+    "min_gap": 0.34353,
+    "steps": 149,
+    "distance": 40.143
+  },
+  {
+    "seed": 208,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.76,
+    "min_gap": 0.36374,
+    "steps": 147,
+    "distance": 40.103
+  },
+  {
+    "seed": 209,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.35011,
+    "steps": 152,
+    "distance": 40.262
+  },
+  {
+    "seed": 210,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.3436,
+    "steps": 157,
+    "distance": 40.129
+  },
+  {
+    "seed": 211,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.33046,
+    "steps": 155,
+    "distance": 40.159
+  },
+  {
+    "seed": 212,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.64,
+    "min_gap": 0.35784,
+    "steps": 158,
+    "distance": 40.338
+  },
+  {
+    "seed": 213,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.32,
+    "min_gap": 0.37702,
+    "steps": 154,
+    "distance": 40.042
+  },
+  {
+    "seed": 214,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.35075,
+    "steps": 157,
+    "distance": 40.075
+  },
+  {
+    "seed": 215,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.37577,
+    "steps": 156,
+    "distance": 40.016
+  },
+  {
+    "seed": 216,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.8,
+    "min_gap": 0.34133,
+    "steps": 160,
+    "distance": 40.321
+  },
+  {
+    "seed": 217,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.32,
+    "min_gap": 0.39609,
+    "steps": 154,
+    "distance": 40.119
+  },
+  {
+    "seed": 218,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.08,
+    "min_gap": 0.32976,
+    "steps": 151,
+    "distance": 40.26
+  },
+  {
+    "seed": 219,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.84,
+    "min_gap": 0.33929,
+    "steps": 148,
+    "distance": 40.312
+  },
+  {
+    "seed": 220,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.37714,
+    "steps": 157,
+    "distance": 40.206
+  },
+  {
+    "seed": 221,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.35282,
+    "steps": 156,
+    "distance": 40.126
+  },
+  {
+    "seed": 222,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.34981,
+    "steps": 152,
+    "distance": 40.071
+  },
+  {
+    "seed": 223,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.0,
+    "min_gap": 0.36311,
+    "steps": 150,
+    "distance": 40.019
+  },
+  {
+    "seed": 224,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.92,
+    "min_gap": 0.35327,
+    "steps": 149,
+    "distance": 40.221
+  },
+  {
+    "seed": 225,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.34077,
+    "steps": 156,
+    "distance": 40.272
+  },
+  {
+    "seed": 226,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.72,
+    "min_gap": 0.3501,
+    "steps": 159,
+    "distance": 40.235
+  },
+  {
+    "seed": 227,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.8,
+    "min_gap": 0.35486,
+    "steps": 160,
+    "distance": 40.262
+  },
+  {
+    "seed": 228,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.72,
+    "min_gap": 0.34998,
+    "steps": 159,
+    "distance": 40.306
+  },
+  {
+    "seed": 229,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.2,
+    "min_gap": 0.34379,
+    "steps": 140,
+    "distance": 40.299
+  },
+  {
+    "seed": 230,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.64,
+    "min_gap": 0.3436,
+    "steps": 158,
+    "distance": 40.32
+  },
+  {
+    "seed": 231,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.35467,
+    "steps": 155,
+    "distance": 40.282
+  },
+  {
+    "seed": 232,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.32,
+    "min_gap": 0.31347,
+    "steps": 154,
+    "distance": 40.148
+  },
+  {
+    "seed": 233,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.34711,
+    "steps": 157,
+    "distance": 40.252
+  },
+  {
+    "seed": 234,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.24,
+    "min_gap": 0.32558,
+    "steps": 153,
+    "distance": 40.04
+  },
+  {
+    "seed": 235,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.72,
+    "min_gap": 0.36887,
+    "steps": 159,
+    "distance": 40.215
+  },
+  {
+    "seed": 236,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.3657,
+    "steps": 155,
+    "distance": 40.054
+  },
+  {
+    "seed": 237,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.76,
+    "min_gap": 0.3666,
+    "steps": 147,
+    "distance": 40.32
+  },
+  {
+    "seed": 238,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.3393,
+    "steps": 155,
+    "distance": 40.093
+  },
+  {
+    "seed": 239,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.34593,
+    "steps": 157,
+    "distance": 40.085
+  },
+  {
+    "seed": 240,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.33739,
+    "steps": 152,
+    "distance": 40.088
+  },
+  {
+    "seed": 241,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.88,
+    "min_gap": 0.33922,
+    "steps": 161,
+    "distance": 40.359
+  },
+  {
+    "seed": 242,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.8,
+    "min_gap": 0.35403,
+    "steps": 160,
+    "distance": 40.304
+  },
+  {
+    "seed": 243,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.36033,
+    "steps": 155,
+    "distance": 40.236
+  },
+  {
+    "seed": 244,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.8,
+    "min_gap": 0.32442,
+    "steps": 160,
+    "distance": 40.259
+  },
+  {
+    "seed": 245,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.36592,
+    "steps": 152,
+    "distance": 40.338
+  },
+  {
+    "seed": 246,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.64,
+    "min_gap": 0.31947,
+    "steps": 158,
+    "distance": 40.06
+  },
+  {
+    "seed": 247,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.34189,
+    "steps": 156,
+    "distance": 40.276
+  },
+  {
+    "seed": 248,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.0,
+    "min_gap": 0.33777,
+    "steps": 150,
+    "distance": 40.155
+  },
+  {
+    "seed": 249,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.34127,
+    "steps": 155,
+    "distance": 40.019
+  },
+  {
+    "seed": 250,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.35806,
+    "steps": 155,
+    "distance": 40.185
+  },
+  {
+    "seed": 251,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.76,
+    "min_gap": 0.35643,
+    "steps": 147,
+    "distance": 40.162
+  },
+  {
+    "seed": 252,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.68,
+    "min_gap": 0.35658,
+    "steps": 146,
+    "distance": 40.12
+  },
+  {
+    "seed": 253,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.37969,
+    "steps": 156,
+    "distance": 40.053
+  },
+  {
+    "seed": 254,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.08,
+    "min_gap": 0.36778,
+    "steps": 151,
+    "distance": 40.122
+  },
+  {
+    "seed": 255,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.8,
+    "min_gap": 0.34187,
+    "steps": 160,
+    "distance": 40.055
+  },
+  {
+    "seed": 256,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.08,
+    "min_gap": 0.36211,
+    "steps": 151,
+    "distance": 40.363
+  },
+  {
+    "seed": 257,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.08,
+    "min_gap": 0.3564,
+    "steps": 151,
+    "distance": 40.243
+  },
+  {
+    "seed": 258,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.35772,
+    "steps": 157,
+    "distance": 40.104
+  },
+  {
+    "seed": 259,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.34709,
+    "steps": 156,
+    "distance": 40.323
+  },
+  {
+    "seed": 260,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.96,
+    "min_gap": 0.32787,
+    "steps": 162,
+    "distance": 40.342
+  },
+  {
+    "seed": 261,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.34172,
+    "steps": 152,
+    "distance": 40.226
+  },
+  {
+    "seed": 262,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.24,
+    "min_gap": 0.33068,
+    "steps": 153,
+    "distance": 40.299
+  },
+  {
+    "seed": 263,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.64,
+    "min_gap": 0.36135,
+    "steps": 158,
+    "distance": 40.302
+  },
+  {
+    "seed": 264,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.35371,
+    "steps": 152,
+    "distance": 40.135
+  },
+  {
+    "seed": 265,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.32844,
+    "steps": 157,
+    "distance": 40.09
+  },
+  {
+    "seed": 266,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.34555,
+    "steps": 152,
+    "distance": 40.025
+  },
+  {
+    "seed": 267,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.36661,
+    "steps": 156,
+    "distance": 40.1
+  },
+  {
+    "seed": 268,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.24,
+    "min_gap": 0.33786,
+    "steps": 153,
+    "distance": 40.231
+  },
+  {
+    "seed": 269,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.92,
+    "min_gap": 0.32878,
+    "steps": 149,
+    "distance": 40.167
+  },
+  {
+    "seed": 270,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.56,
+    "min_gap": 0.34657,
+    "steps": 157,
+    "distance": 40.33
+  },
+  {
+    "seed": 271,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.88,
+    "min_gap": 0.32155,
+    "steps": 161,
+    "distance": 40.165
+  },
+  {
+    "seed": 272,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.96,
+    "min_gap": 0.34018,
+    "steps": 162,
+    "distance": 40.294
+  },
+  {
+    "seed": 273,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.35994,
+    "steps": 152,
+    "distance": 40.029
+  },
+  {
+    "seed": 274,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.37674,
+    "steps": 155,
+    "distance": 40.266
+  },
+  {
+    "seed": 275,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.24,
+    "min_gap": 0.35774,
+    "steps": 153,
+    "distance": 40.378
+  },
+  {
+    "seed": 276,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.08,
+    "min_gap": 0.33724,
+    "steps": 151,
+    "distance": 40.327
+  },
+  {
+    "seed": 277,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.32,
+    "min_gap": 0.32662,
+    "steps": 154,
+    "distance": 40.207
+  },
+  {
+    "seed": 278,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.64,
+    "min_gap": 0.36297,
+    "steps": 158,
+    "distance": 40.311
+  },
+  {
+    "seed": 279,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.6,
+    "min_gap": 0.34685,
+    "steps": 145,
+    "distance": 40.043
+  },
+  {
+    "seed": 280,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.24,
+    "min_gap": 0.34649,
+    "steps": 153,
+    "distance": 40.287
+  },
+  {
+    "seed": 281,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.32,
+    "min_gap": 0.37032,
+    "steps": 154,
+    "distance": 40.194
+  },
+  {
+    "seed": 282,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.35833,
+    "steps": 156,
+    "distance": 40.021
+  },
+  {
+    "seed": 283,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.72,
+    "min_gap": 0.33979,
+    "steps": 159,
+    "distance": 40.169
+  },
+  {
+    "seed": 284,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.34595,
+    "steps": 156,
+    "distance": 40.179
+  },
+  {
+    "seed": 285,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.32,
+    "min_gap": 0.33056,
+    "steps": 154,
+    "distance": 40.038
+  },
+  {
+    "seed": 286,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.37273,
+    "steps": 155,
+    "distance": 40.11
+  },
+  {
+    "seed": 287,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.6,
+    "min_gap": 0.37088,
+    "steps": 145,
+    "distance": 40.236
+  },
+  {
+    "seed": 288,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.48,
+    "min_gap": 0.34314,
+    "steps": 156,
+    "distance": 40.179
+  },
+  {
+    "seed": 289,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.32,
+    "min_gap": 0.35808,
+    "steps": 154,
+    "distance": 40.212
+  },
+  {
+    "seed": 290,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.8,
+    "min_gap": 0.35593,
+    "steps": 160,
+    "distance": 40.365
+  },
+  {
+    "seed": 291,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.92,
+    "min_gap": 0.3396,
+    "steps": 149,
+    "distance": 40.054
+  },
+  {
+    "seed": 292,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.24,
+    "min_gap": 0.33591,
+    "steps": 153,
+    "distance": 40.082
+  },
+  {
+    "seed": 293,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.08,
+    "min_gap": 0.34646,
+    "steps": 151,
+    "distance": 40.081
+  },
+  {
+    "seed": 294,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.16,
+    "min_gap": 0.37,
+    "steps": 152,
+    "distance": 40.212
+  },
+  {
+    "seed": 295,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.0,
+    "min_gap": 0.3383,
+    "steps": 150,
+    "distance": 40.036
+  },
+  {
+    "seed": 296,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 11.68,
+    "min_gap": 0.34422,
+    "steps": 146,
+    "distance": 40.208
+  },
+  {
+    "seed": 297,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.37204,
+    "steps": 155,
+    "distance": 40.384
+  },
+  {
+    "seed": 298,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.88,
+    "min_gap": 0.34304,
+    "steps": 161,
+    "distance": 40.254
+  },
+  {
+    "seed": 299,
+    "mode": "adaptive",
+    "status": "finished",
+    "seconds": 12.4,
+    "min_gap": 0.34519,
+    "steps": 155,
+    "distance": 40.273
+  }
+]
